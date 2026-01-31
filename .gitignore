@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+myenv/
+venv/
+env/
+
+# Logs & runtime files
+*.log
+output.txt
+
+# Databases / indexes (optional – see note)
+memory.db
+faiss_index/
+
+# OS
+.DS_Store
+.env
